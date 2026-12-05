@@ -24,10 +24,11 @@
             <artifactId>model</artifactId>
         </dependency>
         <!-- Depends on model-impl so logic can use models -->
+        <!-- Depends on model-impl so logic can use models -->
         <dependency>
             <groupId>patmal.workshops.student.impl</groupId>
             <artifactId>model-impl</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>${project.version}</version>
         </dependency>
     </dependencies>
 
