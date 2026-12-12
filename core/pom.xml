@@ -6,7 +6,7 @@
 
     <parent>
         <groupId>patmal.workshops.student.impl</groupId>
-        <artifactId>WorkshopSystemMaven</artifactId>
+        <artifactId>root</artifactId>
         <version>1.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
